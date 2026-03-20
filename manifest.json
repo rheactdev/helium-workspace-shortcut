@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Helium Workspace Manager",
+  "version": "1.2",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["tabs", "tabGroups"],
+  "commands": {
+    "group_and_collapse": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Group all loose tabs and collapse"
+    },
+    "toggle_active_group": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+U",
+        "mac": "Command+Shift+U"
+      },
+      "description": "Toggle collapse/expand for current group"
+    },
+    "delete_all_groups": {
+      "suggested_key": {
+        "default": "Alt+Shift+D",
+        "mac": "Alt+Shift+D"
+      },
+      "description": "Close all tab groups entirely"
+    }
+  }
+}
